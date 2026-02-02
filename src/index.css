@@ -1,0 +1,201 @@
+/* ===========================
+   General Styles
+=========================== */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f3f4f6; /* similar to bg-gray-100 */
+}
+
+/* ===========================
+   Containers
+=========================== */
+.dashboard-container,
+.userlist-container,
+.edituser-container,
+.createuser-container {
+  padding: 32px; /* p-8 */
+  max-width: 600px; /* for forms, dashboard will override if needed */
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* ===========================
+   Titles
+=========================== */
+.dashboard-title,
+.title {
+  font-weight: bold;
+  margin-bottom: 32px;
+  color: #1f2937; /* gray-800 */
+}
+
+.dashboard-title {
+  font-size: 2.5rem; /* text-4xl */
+}
+
+.title {
+  font-size: 2rem; /* text-3xl */
+}
+
+/* ===========================
+   Form Styles (Create & Edit User)
+=========================== */
+.form-card {
+  background-color: #fff;
+  padding: 24px; /* p-6 */
+  border-radius: 12px; /* rounded-lg */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 8px 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.submit-btn {
+  padding: 8px 24px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+}
+
+/* Buttons color variants */
+.submit-btn.blue {
+  background-color: #2563eb;
+}
+
+.submit-btn.blue:hover {
+  background-color: #1d4ed8;
+}
+
+.submit-btn.green {
+  background-color: #16a34a;
+}
+
+.submit-btn.green:hover {
+  background-color: #15803d;
+}
+
+/* ===========================
+   UserList Table Styles
+=========================== */
+.user-table {
+  width: 100%;
+  background-color: #fff;
+  border-collapse: collapse;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.user-table th {
+  text-align: left;
+  padding: 16px;
+  background-color: #e5e7eb; /* gray-200 */
+}
+
+.user-table td {
+  padding: 16px;
+  border-top: 1px solid #ddd;
+}
+
+.edit-link {
+  color: #2563eb; /* blue-600 */
+  margin-right: 16px;
+  text-decoration: none;
+}
+
+.delete-btn {
+  color: #dc2626; /* red-600 */
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.edit-link:hover,
+.delete-btn:hover {
+  text-decoration: underline;
+}
+
+.search-input {
+  margin-bottom: 24px;
+  width: 256px;
+  padding: 8px 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+/* ===========================
+   Dashboard Cards
+=========================== */
+.cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 768px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .cards-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.card {
+  background-color: #fff;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+  border: 1px solid #e5e7eb;
+}
+
+.card h2 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #4b5563; /* gray-600 */
+}
+
+.card-value {
+  margin-top: 16px;
+  font-weight: bold;
+  font-size: 3rem;
+}
+
+.card-value.blue {
+  color: #2563eb;
+}
+
+.card-value.green {
+  color: #16a34a;
+}
+
+.card-value:not(.blue):not(.green) {
+  font-size: 1.875rem;
+  font-weight: 500;
+  color: #374151; /* gray-700 */
+  margin-top: 8px;
+}
